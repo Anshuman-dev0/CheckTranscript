@@ -1,0 +1,27 @@
+vpm_id,transcript
+VPM-1001,"Agent: Hello, thank you for calling Squadstack. Am I speaking with Mr. Rajesh?
+Customer: Yes, this is Rajesh.
+Agent: Great, Rajesh! Before we proceed, I want to inform you that this call is recorded for quality and training purposes. I see you recently showed interest in our credit card service. Are you still interested in this credit card offer?
+Customer: Yes, I am looking for a travel card.
+Agent: Perfect! Let's get started. To verify, can you please confirm your email address?
+Customer: Sure, it is rajesh@example.com.
+Agent: Got it. I've initiated your application. Thank you!"
+VPM-1002,"Agent: Hi, is this Amit?
+Customer: Yes, Amit here.
+Agent: Hi Amit, I'm calling to tell you about our new home loan schemes. We have some exciting discount offers right now. Do you want to hear more about this home loan offer?
+Customer: No, I'm not looking for a loan right now.
+Agent: Okay, no problem. Let me verify your contact details. Is your email amit12@example.com?
+Customer: Yes, that is correct.
+Agent: Thank you for your time, have a great day!"
+VPM-1003,"Agent: Welcome to Squadstack. This call is being recorded for training purposes.
+Customer: Yes, hello?
+Agent: We are calling because we have a discount on internet plans. Our speeds are super fast and we have great pricing. Let me check your email address. Is it broadband_user@example.com?
+Customer: Yes, that's mine.
+Agent: Great, I'll send the details there. Goodbye."
+VPM-1004,"Agent: Hello, am I speaking with Priya?
+Customer: Yes, Priya speaking.
+Agent: Hi Priya! I want to let you know that our call is recorded for quality monitoring. We have an exclusive upgrade offer for your current mobile plan. Are you interested in getting this mobile plan upgrade?
+Customer: Yes, what does it include?
+Agent: It has unlimited calls and 50GB data. Can you verify your email address first so I can unlock the offer?
+Customer: It's priya.sharma@example.com.
+Agent: Excellent, thank you Priya. Let me process it."
