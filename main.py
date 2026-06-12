@@ -329,9 +329,22 @@ st.markdown("<div class='subtitle'>Automated Call Transcript Quality Assurance v
 # ----------------- SIDEBAR -----------------
 st.sidebar.markdown("### API Configuration")
 
-# Load OpenRouter key from environment
-env_key = os.getenv("OPENROUTER_API_KEY", "")
-api_key = st.sidebar.text_input("OpenRouter API Key", value=env_key, type="password", help="Enter your OpenRouter API key. By default, it reads from the workspace .env file.")
+# Load OpenRouter key from secrets or environment
+api_key = ""
+if "OPENROUTER_API_KEY" in st.secrets:
+    api_key = st.secrets["OPENROUTER_API_KEY"]
+elif os.getenv("OPENROUTER_API_KEY"):
+    api_key = os.getenv("OPENROUTER_API_KEY")
+
+# If API key is found, display confirmation but keep the key hidden. Otherwise, show password input.
+if api_key:
+    st.sidebar.success("API Key configured successfully")
+else:
+    api_key = st.sidebar.text_input(
+        "OpenRouter API Key", 
+        type="password", 
+        help="API key not found in environment. Please enter it manually."
+    )
 
 # Model selection
 model_options = [
