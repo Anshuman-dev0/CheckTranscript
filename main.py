@@ -372,10 +372,15 @@ st.sidebar.markdown("""
 # Initialize Session States
 if "questions" not in st.session_state:
     st.session_state.questions = [
-        "Did the agent greet the customer using their name?",
-        "Did the agent state that the call is being recorded?",
-        "Did the agent ask the customer if they are interested in the offer?",
-        "Did the agent confirm the customer's phone number or email?"
+        "Did the agent verify the customer's city and pincode? (Q1)",
+        "Did the agent ask about the property type (independent/apartment), ownership (owner/tenant), and roof rights/NOC? (Q2)",
+        "Did the agent verify the terrace material/roof type? (Q3)",
+        "Did the agent ask about the rooftop/terrace size? (Q4)",
+        "Did the agent ask whether the electricity meter is government or private? (Q5)",
+        "Did the agent ask about the monthly electricity bill amount? (Q6)",
+        "Did the agent ask about the power cut duration or frequency? (Q7)",
+        "Did the agent schedule the home visit date and time slot? (Q8)",
+        "Did the agent capture address details and confirm the compiled address? (Q9)"
     ]
 
 if "results" not in st.session_state:
